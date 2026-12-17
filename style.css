@@ -1,0 +1,519 @@
+/* CONFIGURAÇÃO GERAL DO SITE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fc;
+    color: #263747;
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #174b70;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 19px;
+    margin-top: 8px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    color: #174b70;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+section p {
+    margin-bottom: 20px;
+}
+
+/* BOTÕES */
+
+.botao {
+    display: block;
+    width: fit-content;
+    background-color: #187b78;
+    color: white;
+    text-decoration: none;
+    padding: 16px 24px;
+    margin: 10px 8px 5px 0;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+}
+
+.botao:hover {
+    background-color: #105b59;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #174b70;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .botao {
+        display: block;
+        margin: 12px 0;
+        width: 100%;
+    }
+
+}  
+    /* FRASE ESPECIAL DO PROJETO */
+
+.frase-destaque {
+    color: #174b70;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+    font-size: 20px;
+    margin: 30px 15px;
+    padding: 20px;
+} 
+
+/* FORMULARIO PRECISO DE COMPANHIA */
+
+#formulario-companhia {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+    margin-top: 25px;
+}
+
+#formulario-voluntario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+    margin-top: 25px;
+}
+#formulario-companhia label,
+#formulario-voluntario label {
+    display: block;
+    font-weight: bold;
+    color: #333333;
+}
+
+#formulario-companhia input:not([type="checkbox"]),
+#formulario-companhia select,
+#formulario-companhia textarea,
+#formulario-voluntario input:not([type="checkbox"]),
+#formulario-voluntario select,
+#formulario-voluntario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+/* EFEITO DE FOCO DOS CAMPOS */
+
+#formulario-companhia input:not([type="checkbox"]):focus,
+#formulario-companhia select:focus,
+#formulario-companhia textarea:focus,
+#formulario-voluntario input:not([type="checkbox"]):focus,
+#formulario-voluntario select:focus,
+#formulario-voluntario textarea:focus {
+    border-color: #287f83;
+    outline: 2px solid #287f83;
+    outline-offset: 2px;
+}
+#formulario-companhia textarea,
+#formulario-voluntario textarea {
+    min-height: 90px;
+}
+
+#formulario-companhia input[type="checkbox"],
+#formulario-voluntario input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+    accent-color: #287f83;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+#formulario-companhia label:has(input[type="checkbox"]),
+#formulario-voluntario label:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+#formulario-companhia input[type="checkbox"],
+#formulario-voluntario input[type="checkbox"] {
+    flex-shrink: 0;
+    margin-top: 4px;
+    margin-right: 0;
+}
+#formulario-companhia button,
+#formulario-voluntario button {
+    padding: 18px;
+    background-color: #287f83;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* AVISOS DE PRIVACIDADE DOS FORMULÁRIOS */
+
+#aviso-privacidade,
+#aviso-privacidade-voluntario {
+    background-color: #f0f6f6;
+    border-left: 4px solid #287f83;
+    padding: 16px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+#aviso-privacidade h3,
+#aviso-privacidade-voluntario h3 {
+    color: #245b60;
+    margin-bottom: 8px;
+}
+
+#aviso-privacidade p,
+#aviso-privacidade-voluntario p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+#aviso-privacidade p:last-child,
+#aviso-privacidade-voluntario p:last-child {
+    margin-bottom: 0;
+}
+/* MENU DE NAVEGAÇÃO */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background-color: #105b59;
+}
+/* EFEITO HOVER DOS FORMULÁRIOS */
+
+#formulario-companhia button:hover,
+#formulario-voluntario button:hover,
+#formulario-companhia button:focus-visible,
+#formulario-voluntario button:focus-visible {
+    background-color: #105b59;
+}
+/* MENSAGEM DE CONFIRMAÇÃO DOS FORMULÁRIOS */
+
+.mensagem-confirmacao {
+    background-color: #f0f6f6;
+    border: 1px solid #287f83;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.mensagem-confirmacao h3 {
+    color: #174b70;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.mensagem-confirmacao p {
+    margin-bottom: 12px;
+}
+
+.mensagem-confirmacao[hidden] {
+    display: none;
+}
+
+/* ACCORDION DO REGULAMENTO */
+
+.capitulo-regulamento {
+    border: 1px solid #d5e2e6;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.capitulo-regulamento summary {
+    background-color: #edf3f7;
+    color: #174b70;
+    padding: 18px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.capitulo-regulamento summary:hover {
+    background-color: #dce9ef;
+}
+
+.capitulo-regulamento[open] summary {
+    background-color: #287f83;
+    color: white;
+}
+
+.capitulo-regulamento p {
+    padding: 10px 20px;
+    margin: 0;
+}
+
+.capitulo-regulamento h3 {
+    color: #174b70;
+    font-size: 20px;
+    padding: 20px 20px 5px;
+}
+
+.capitulo-regulamento ul {
+    padding: 10px 30px 15px 45px;
+}
+
+.capitulo-regulamento li {
+    margin-bottom: 10px;
+}
+
+
+/* IMAGEM DE CONVIVÊNCIA */
+
+.imagem-convivencia {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 12px;
+}
+
+/* REFINAMENTO DAS FRASES PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .frase-destaque {
+        margin: 20px 0;
+        padding: 10px 5px;
+    }
+
+}
+
+/* AVISO DE VERSÃO DEMONSTRATIVA */
+
+.aviso-demonstrativo {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #d5e2e6;
+}
+
+.aviso-demonstrativo h3 {
+    color: #174b70;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.aviso-demonstrativo p {
+    color: #263747;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+/* TEXTO DE ACOLHIMENTO */
+
+.texto-acolhimento {
+    background-color: #e5eef5;
+    color: #174b70;
+    border-left: 4px solid #174b70;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.texto-acolhimento p:last-child {
+    margin-bottom: 0;
+}
+
+/* QUADRO DAS FRASES ESPECIAIS */
+
+.quadro-frases {
+    background-color: #174b70;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.frase-principal {
+    color: #f5e3b5;
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #7793a6;
+    margin-bottom: 20px;
+}
+
+.frase-secundaria {
+    color: #ffffff;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.quadro-frases p:last-child {
+    margin-bottom: 0;
+}
+/* ORIENTAÇÃO SOBRE AS FUNCIONALIDADES DOS FORMULÁRIOS */
+
+.aviso-formulario {
+    background-color: #f5f8fc;
+    color: #263747;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.aviso-formulario h3 {
+    color: #174b70;
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.aviso-formulario p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+/* DIRETRIZES DE PRIVACIDADE */
+
+.diretriz-privacidade {
+    color: #245b60;
+    font-size: 16px;
+    font-style: italic;
+}
+/* IDEALIZAÇÃO E DESENVOLVIMENTO */
+
+.idealizacao {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #d5e2e6;
+}
+
+.idealizacao h3 {
+    color: #174b70;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.perfil-idealizadora {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.foto-idealizadora {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 50%;
+    border: 2px solid #287f83;
+    flex-shrink: 0;
+}
+
+.identificacao-idealizadora h4 {
+    color: #174b70;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.identificacao-idealizadora p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.credito-ia {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #263747;
+}
+
+@media (max-width: 600px) {
+    .perfil-idealizadora {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+}
